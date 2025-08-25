@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Description</title>
+</head>
+<body>
+    <script>
+        let loctionName = ' Lagos';
+        let Temperature = 22;
+
+        if (Temperature <=0) {
+            console.log( loctionName + 'is freezing');
+        }
+        else if(Temperature>= 1 && Temperature<=10) {
+            console.log(loctionName + 'is cold');
+        }
+        else if(Temperature>= 11 && Temperature <= 20) {
+            console.log(loctionName + 'is mild');
+        }
+        else if (Temperature >= 21 && Temperature <= 30) {
+            console.log(loctionName + 'is warm');
+        }
+        else {
+            console.log(loctionName + 'is hot')
+        }
+    </script>
+</body>
+</html>

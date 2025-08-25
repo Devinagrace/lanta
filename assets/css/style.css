@@ -1,0 +1,128 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+.header-menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 100px 10px;
+    align-items: center;
+}
+.logo img{
+    width: 150px;
+}
+.menu .menu-ul{
+    display: flex;
+    list-style: none;
+}
+.menu .menu-ul li{
+    padding: 17px;
+}
+
+.menu .menu-ul li a{
+    text-decoration: none;
+    color: black;
+    font-family: "montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+.team-cta-btn{
+    border: 2px solid #16205F;
+    padding: 5px 30px 10px;
+    text-decoration: none;
+    color: #16205F;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-family: "montserrat", sans-serif;
+    font-size: 14px;
+}
+.cta-contact-btn{
+    padding: 5px 30px 10px;
+    text-decoration: none;
+    color: black;
+}
+.hero-section{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 30px 200px;
+    background-color: whitesmoke;
+    position: relative;
+}
+
+.hero-text{
+    background-color: white;
+    position: absolute;
+    top: 30%;
+    left: 150px;
+    padding: 20px;
+    border-top-right-radius: 50px;  
+}
+
+.hero-text h1{
+    font-size: 2.5em;
+    color: navy;
+}
+.hero-text p{
+    color: dimgray;
+    margin: 20px 0;
+}
+.btn-filled{
+    background-color: orange;
+    color: white;
+    padding:10px 20px ;
+    text-decoration:none ;
+    border-radius:5px ;
+}
+.hero-image img {
+    width: 900px;
+    border-radius: 10px;
+}
+.services{
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 70px;
+    background-color: white;
+}
+.services-box{
+    display: flex;
+    gap: 30px;
+}
+.services-box h3{
+    color: navy;
+    margin-bottom: 10px;
+}
+.services-image img{
+    width: 60px;
+    background-color: yellow;
+    border-radius: 10px;
+}
+.logo{
+    animation: bounce 0.9s ease-in-out;
+}
+
+@keyframes bounce{
+   4%{
+    transform: rotateX(50deg);
+   }
+
+   50%{
+    transition: 10s;
+   }
+   100%{
+    translate: 5;
+   }
+   
+
+   
+
+
+}
